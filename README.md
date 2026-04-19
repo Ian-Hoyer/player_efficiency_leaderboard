@@ -14,6 +14,10 @@ pip install -r requirements.txt
 python main.py
 
 
+## Graph
+
+![Leaderboard](outputs/leaderboard.png)
+
 ## Key Finding
 
 Jalen Duren led all qualified players in TS%, which is notable given he is a center who primarily scores at the rim. Shai Gilgeous-Alexander was close behind, which is impressive for a point guard who creates his own shot at such a high volume.
